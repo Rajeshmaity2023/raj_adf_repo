@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "RAJ-DF-PRO-ADF"
+		},
+		"ls_adls_properties_typeProperties_url": {
+			"value": "https://rajdfpro.dfs.core.windows.net/"
+		},
+		"ls_azuresql_properties_typeProperties_server": {
+			"value": "rajsqldb1234.database.windows.net"
+		},
+		"ls_azuresql_properties_typeProperties_database": {
+			"value": "sql-db-adb-project"
+		},
+		"ls_azuresql_properties_typeProperties_userName": {
+			"value": "rajsqldb"
+		},
+		"ls_databricks_properties_typeProperties_existingClusterId": {
+			"value": "1214-114525-ke8adguz"
+		},
+		"ls_keyvault_properties_typeProperties_baseUrl": {
+			"value": "https://rajadbkeyvault.vault.azure.net/"
+		},
+		"ls_postgresql_properties_typeProperties_server": {
+			"value": "ep-sweet-bar-bilcfqpd-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"ls_postgresql_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"ls_postgresql_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		}
+	}
+}
